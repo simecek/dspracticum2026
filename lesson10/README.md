@@ -10,7 +10,7 @@
 
 [brno_accidents.csv.gz](brno_accidents.csv.gz): traffic accidents in Brno 2010–2023 recorded by the Police of the Czech Republic, from [data.brno.cz](https://data.brno.cz/datasets/298c37feb1064873abdccdc2a10b605f) (licence CC BY), downloaded on Dec 3, 2026. One row per participant of an accident (74,099 rows, 69 columns).
 
-## Assignment 04 (due ⟨Dec 16, 8:00⟩)
+## Assignment 04 (due Dec 11, 8:00)
 
 Predict the asking price of Prague apartments.
 
