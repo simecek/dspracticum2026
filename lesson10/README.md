@@ -42,7 +42,7 @@ Predict the asking price of Prague apartments.
 
 </details>
 
-The data were scraped from [Sreality](https://www.sreality.cz) in 2025. If you want to scrape similar data yourself: all listings are at `https://www.sreality.cz/api/cs/v2/estates` (e.g. `?category_main_cb=1&category_type_cb=1&locality_region_id=10` = apartments, for sale, Prague), and the details of one listing at `https://www.sreality.cz/api/cs/v2/estates/<hash_id>`, where `hash_id` is the number at the end of the listing's URL.
+The data were scraped from [Sreality](https://www.sreality.cz) in 2025.
 
 ## Links
 
