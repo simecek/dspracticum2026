@@ -1,5 +1,7 @@
 **Date**: Dec 4, 2026
 
+**Slides**: [slides10.pdf](slides10.pdf)
+
 **Tabular data**: exploring a table with many columns, choosing features and spotting leakage, PCA, decision trees, random forests, gradient boosting (XGBoost, LightGBM, CatBoost), and tabular foundation models that learn in context.
 
 ## Notebook
@@ -16,7 +18,7 @@ Predict the asking price of Prague apartments.
 
 * The training and test data are on Slack (`appartments_train.csv`, `appartments_test.csv`). In the test data the price is empty; the training apartments were chosen at random from the same sample.
 * The metric is the [mean absolute percentage error (MAPE)](https://en.wikipedia.org/wiki/Mean_absolute_percentage_error).
-* Submit a CSV with two columns, the apartment `id` and the predicted `price` (other columns are ignored), through the form: ⟨form link⟩.
+* Submit a CSV with two columns, the apartment `id` and the predicted `price` (other columns are ignored), through the form (the link is on Slack).
 * Any method is allowed: gradient boosting, a tabular foundation model, the advert text, an ensemble, a coding agent.
 
 <details>
