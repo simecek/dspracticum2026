@@ -21,6 +21,6 @@ In the upcoming sessions, we will cover topics like *Convolutional Neural Networ
   1. [Lesson 07](lesson07/) (13.11.): Tool calling, the agent loop, coding agents (opencode)
   1. [Lesson 08](lesson08/) (21.11.): Working with a coding agent (opencode): models, safety, sandboxing, AGENTS.md, MCP, skills
   1. [Lesson 09](lesson09/) (27.11.): Time series forecasting with sktime: baselines, classical models, foundation models
-  1. Lesson 10 (4.12.): Tabular data (Assignment 04)
+  1. [Lesson 10](lesson10/) (4.12.): Tabular data: leakage, PCA, trees, gradient boosting, tabular foundation models (Assignment 04)
   1. Lesson 11 (11.12.): AI in biology
   1. Lesson 12 (18.12.): Ethical questions, final discussion (show & tell)
