@@ -1,5 +1,7 @@
 **Date**: Nov 27, 2026
 
+**Slides**: [slides09.pdf](slides09.pdf)
+
 **Time series forecasting**: naive baselines, decomposition, classical models (ETS, ARIMA, TBATS, Prophet), machine learning via reduction, time series foundation models (TimesFM, Chronos-2, TiRex-2, Timestral), ensembles and backtesting, all with [sktime](https://www.sktime.net).
 
 ## Notebook
